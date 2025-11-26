@@ -21,7 +21,143 @@
     </header>
 
     <main>
-        <!-- Día 2 continuará aquí -->
+        <section id="proxima-reunion">
+            <h2>Próxima reunión</h2>
+
+            <article>
+                <h3>Libro: "El bosque de los secretos"</h3>
+                <figure>
+                    <img src="img-bosque.jpg" alt="Portada del libro El bosque de los secretos">
+                    <figcaption>Portada del libro</figcaption>
+                </figure>
+                <p><strong>Fecha:</strong> 14 de marzo - <strong>Hora:</strong> 18:00 - <strong>Lugar:</strong> Sede vecinal</p>
+
+                <ul>
+                    <li>Bienvenida y presentación</li>
+                    <li>Debate del libro</li>
+                    <li>Ronda de recomendaciones</li>
+                    <li>Café y convivencia</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="reseñas">
+            <h2>Reseñas de libros anteriores</h2>
+
+            <article>
+                <h3>"La canción del viento" - Ana Ruiz</h3>
+                <p>Una historia emotiva sobre la búsqueda personal y los cambios inesperados de la vida.</p>
+            </article>
+
+            <article>
+                <h3>"Sombras en el agua" - Carlos Medina</h3>
+                <p>Un thriller inquietante que mantiene el misterio hasta el capítulo final.</p>
+            </article>
+        </section>
+
+        <section id="calendario">
+            
+            <h2>Próximos eventos</h2>
+
+            <table>
+
+                <caption>Calendario de reuniones</caption>
+                
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Libro</th>
+                        <th>Autor</th>
+                        <th>Lugar</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>14 marzo</td>
+                        <td>El bosque de los secretos</td>
+                        <td>Lucía Herrera</td>
+                        <td>Sede vecinal</td>
+                    </tr>
+                    <tr>
+                        <td>28 marzo</td>
+                        <td>Puertas de cristal</td>
+                        <td>Laura Viera</td>
+                        <td>Sede vecinal</td>
+                    </tr>
+                    <tr>
+                        <td>11 abril</td>
+                        <td>Fragmentos del pasado</td>
+                        <td>Mario Pérez</td>
+                        <td>Sede vecinal</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <section id="inscripcion">
+            <h2>Inscripción al club</h2>
+            
+            <form action="https://webhook.site/e938eb84-4b30-41aa-b729-4208788521f7" method="POST"> <!--Actualizar url webhook cuando este caduque-->
+        
+                <fieldset>
+
+                    <legend>Datos personales</legend>
+
+                    <label>Nombre:
+                        <input type="text" name="nombre" required>
+                    </label>
+
+                    <label>Email:
+                        <input type="email" name="email" required>
+                    </label>
+
+                    <label>Teléfono:
+                        <input type="tel" name="telefono" required>
+                    </label>
+
+                </fieldset>
+
+                <label>Género literario preferido:
+                    <select name="genero">
+                        <option>Fantasía</option>
+                        <option>Novela histórica</option>
+                        <option>Ciencia ficción</option>
+                        <option>Misterio</option>
+                        <option>Romántica</option>
+                    </select>
+                </label>
+
+                <label>Comentarios:
+                    <textarea name="comentarios"></textarea>
+                </label>
+
+                <p>Horario preferido:</p>
+                <label><input type="radio" name="horario" value="mañana"> Mañana</label>
+                <label><input type="radio" name="horario" value="tarde"> Tarde</label>
+
+                <p>Preferencias de contacto:</p>
+                <label><input type="checkbox" name="contacto" value="email"> Email</label>
+                <label><input type="checkbox" name="contacto" value="telefono"> Teléfono</label>
+
+                <button type="submit">Enviar inscripción</button>
+            </form>
+        </section>
+
+        <aside>
+            
+            <h2>Consejos y normas del club</h2>
+            
+            <ul>
+                <li>Llega con tiempo.</li>
+                <li>Respeta la opinión de los demás.</li>
+                <li>Trae tus recomendaciones.</li>
+                <li>Participa en el debate libremente.</li>
+            </ul>
+
+        </aside>
+
     </main>
 
     <footer>
